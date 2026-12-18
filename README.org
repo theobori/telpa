@@ -1,5 +1,9 @@
-#+TITLE: MyELPA -- Curate your very own ELPA
+#+TITLE: My own Emacs Lisp Package Archive
 #+OPTIONS: toc:nil
+
+It contains my Emacs packages.
+
+** MyELPA -- Curate your very own ELPA
 
 MyELPA allows anyone to easily and quickly publish their own ELPA.
 
