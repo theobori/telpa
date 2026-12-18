@@ -1,0 +1,4 @@
+(qbittorrent-transient
+ :fetcher github
+ :repo "theobori/qbittorrent-transient"
+ :files ("qbittorrent-transient.el"))
