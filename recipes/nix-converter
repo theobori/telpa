@@ -1,0 +1,4 @@
+(nix-converter
+ :fetcher github
+ :repo "theobori/emacs-nix-converter"
+ :files ("nix-converter.el"))
