@@ -1,0 +1,4 @@
+(dashboard-ddnet
+ :fetcher github
+ :repo "theobori/dashboard-ddnet"
+ :files ("dashboard-ddnet.el"))
