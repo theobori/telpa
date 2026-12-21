@@ -1,0 +1,4 @@
+(dashboard-switch
+ :fetcher github
+ :repo "theobori/dashboard-switch"
+ :files ("dashboard-switch.el"))
