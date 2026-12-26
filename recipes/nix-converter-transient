@@ -1,0 +1,4 @@
+(nix-converter-transient
+ :fetcher github
+ :repo "theobori/nix-converter-transient"
+ :files ("nix-converter-transient.el"))
