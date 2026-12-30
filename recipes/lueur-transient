@@ -1,0 +1,4 @@
+(lueur-transient
+ :fetcher github
+ :repo "theobori/lueur-transient"
+ :files ("lueur-transient.el"))
